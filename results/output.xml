@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.3 on win32)" generated="2026-02-23T22:31:46.524462" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Tests" source="C:\Users\HP\PycharmProjects\sgbi-inc-test-engineer-automation-ai-systems-team-6\tests\auth\login_tests.robot">
+<test id="s1-t1" name="Login Test Template" line="7">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-23T22:31:47.583782" level="INFO">Implement login test here</msg>
+<arg>Implement login test here</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-23T22:31:47.582696" elapsed="0.001232"/>
+</kw>
+<doc>Placeholder for login test</doc>
+<tag>auth</tag>
+<status status="PASS" start="2026-02-23T22:31:47.580192" elapsed="0.004279"/>
+</test>
+<doc>Template for Auth tests</doc>
+<status status="PASS" start="2026-02-23T22:31:46.528935" elapsed="1.056691"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">auth</stat>
+</tag>
+<suite>
+<stat name="Login Tests" id="s1" pass="1" fail="0" skip="0">Login Tests</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-02-23T22:31:47.572367" level="WARN">Imported library 'C:\Users\HP\PycharmProjects\sgbi-inc-test-engineer-automation-ai-systems-team-6\config\env_config.py' contains no keywords.</msg>
+</errors>
+</robot>
