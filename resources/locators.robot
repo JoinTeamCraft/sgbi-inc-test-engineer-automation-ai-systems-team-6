@@ -1,7 +1,10 @@
-*** Settings ***
-Documentation     Template for common locators
-Library           SeleniumLibrary
 
 *** Variables ***
-# Add your application locators here
-# ${EXAMPLE_LOCATOR}    id=example
+
+${EMAIL_FIELD}         xpath=//input[@name='email']
+${PASSWORD_FIELD}      xpath=//input[@name='password']
+${LOGIN_BUTTON}        xpath=//button[contains(text(),'Login')]
+${LOGOUT_LINK}         xpath=//nav//a[contains(text(),'Logout')]
+
+
+

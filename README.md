@@ -15,6 +15,7 @@ This is a clean template for a Robot Framework project with Python extensions.
 1. **Install Dependencies**:
 
    ```bash
+   
    pip install robotframework robotframework-seleniumlibrary
    ```
 
